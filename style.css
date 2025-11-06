@@ -1,0 +1,12 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.bg-img{
+    background-image: url("https://png.pngtree.com/background/20250102/original/pngtree-advertising-restaurant-menu-with-fast-food-images-through-online-banners-social-picture-image_15837895.jpg");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+
+}
